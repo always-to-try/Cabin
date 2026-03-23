@@ -1,4 +1,4 @@
-I am studing linux.
+I am studing Unix.
 I am studing git.
-It is easy, but also a little difficult.
+It is not easy, but also a little difficult.
 
